@@ -1,25 +1,25 @@
 class Patchloom < Formula
   desc "Structured file editing library and CLI for AI agents: parser-backed JSON/YAML/TOML edits, AST-aware code operations, multi-file batching, markdown operations, and MCP server"
   homepage "https://patchloom.github.io/patchloom/"
-  version "0.38.0"
+  version "0.39.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-aarch64-apple-darwin.tar.xz"
-      sha256 "cd8330518ee1903e6ef26fbcf6d3810a740e4da9ca7e8936d1456222aa2e08b8"
+      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-aarch64-apple-darwin.tar.xz"
+      sha256 "bf34b55f9d58077d195e31add23af7d0bcbcde98929f93eaee56dd86c1e1282e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-x86_64-apple-darwin.tar.xz"
-      sha256 "a281162ecbab64d095a6a7ba0c8109b3275a37b31ef387529ef339f275f2da41"
+      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-x86_64-apple-darwin.tar.xz"
+      sha256 "1dd53a1c7e955d14170e3ca6813fbae39839782c61f395bec791f39264dbd41d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "10f15fe44268f03189514a79e05a7c436335ee172e3eca5cd5438d3395606780"
+      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "93f1c1dc8954db1662fc2fe9b611935de96eaa6ce8eeb91f913081fd44f1167f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "af6139707f595bc334bbbaf56a1f356c235bd2e4b07050d41d1fad394289d11b"
+      url "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "406e29122165b4aabce1c84fb804d4c0f0dce49899fe87247cca5a0ab0debb0a"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
